@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Canvas Test Helper",
+  "version": "1.0.0",
+  "description": "AI-powered assistant for Canvas practice tests using Gemini API",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://*.instructure.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.instructure.com/courses/*/quizzes/*/take*"],
+      "js": ["content/content-script.js"],
+      "css": ["content/content-styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

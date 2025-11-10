@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Canvas Test Helper Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Canvas Test Helper</h1>
+    <p class="description">Configure your Gemini API key to enable AI-powered answers</p>
+    
+    <div class="status-indicator" id="statusIndicator">
+      <span class="status-dot" id="statusDot"></span>
+      <span class="status-text" id="statusText">Not configured</span>
+    </div>
+    
+    <div class="form-group">
+      <label for="apiKeyInput">Gemini API Key</label>
+      <input 
+        type="password" 
+        id="apiKeyInput" 
+        placeholder="Enter your API key"
+        autocomplete="off"
+      >
+    </div>
+    
+    <button id="saveButton" class="save-button">Save API Key</button>
+    
+    <div class="message" id="message"></div>
+    
+    <div class="help-text">
+      <p>Don't have an API key? <a href="https://aistudio.google.com/app/apikey" target="_blank">Get one from Google AI Studio</a></p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
